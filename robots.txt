@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zeelgreeth.netlify.app/sitemap.xml
